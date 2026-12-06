@@ -1,0 +1,12 @@
+{
+  "cv_accuracy": {
+    "Logistic Regression": 0.9700687185443282,
+    "KNN (k=3)": 0.9714527680991096,
+    "SVM (RBF)": 0.9832970383275261,
+    "Random Forest": 0.9749419279907083
+  },
+  "best_model": "SVM (RBF)",
+  "test_accuracy": 0.9805555555555555,
+  "train_size": 1437,
+  "test_size": 360
+}
